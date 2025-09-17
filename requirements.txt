@@ -1,0 +1,4 @@
+python-telegram-bot==21.3
+requests==2.31.0
+fake-useragent==1.4.0
+playwright==1.40.0 
